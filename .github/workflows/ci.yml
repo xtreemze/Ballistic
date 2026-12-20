@@ -23,7 +23,7 @@ jobs:
           node-version-file: .nvmrc
 
       - name: Install tooling
-        run: npm install --ignore-scripts --no-audit --no-fund
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Validate workspace
         run: npm run check
