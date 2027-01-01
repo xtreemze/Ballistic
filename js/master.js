@@ -248,8 +248,14 @@ Y8b  d8 `8b  d8' 88booo. 88booo.   .88.   db   8D   .88.   `8b  d8' 88  V888
   });
   return scene;
 });
+let resizePending = false;
 window.addEventListener("resize", () => {
-  engine.resize();
+  if (resizePending) return;
+  resizePending = true;
+  requestAnimationFrame(() => {
+    resizePending = false;
+    engine.resize();
+  });
 });
 // document.documentElement.addEventListener('touchmove', (event) => {
 //   event.preventDefault();

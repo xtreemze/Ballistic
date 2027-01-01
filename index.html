@@ -35,6 +35,11 @@
       touch-action: none;
     }
 
+    #renderCanvas:focus-visible {
+      outline: 3px solid white;
+      outline-offset: -5px;
+    }
+
     #babylonjsLoadingDiv {
       background-color: #6485b8 !important;
     }
@@ -45,7 +50,7 @@
   <script src="./js/babylon.js"></script>
 </head>
 <body>
-  <canvas id="renderCanvas" touch-action="none"></canvas>
+  <canvas id="renderCanvas" touch-action="none" aria-label="Ballistic game"></canvas>
 
   <script src="./js/master.js"></script>
   <script src="./js/desktop-controls.js"></script>

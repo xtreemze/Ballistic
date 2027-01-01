@@ -1,4 +1,4 @@
-const CACHE_NAME = "ballistic-v2026-10-06-source-runtime-fix";
+const CACHE_NAME = "ballistic-v2026-10-06-canvas-focus";
 const APP_SHELL = [
   "./",
   "./index.html",

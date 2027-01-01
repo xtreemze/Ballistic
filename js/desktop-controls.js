@@ -16,6 +16,7 @@
   }
 
   function configureCamera(camera) {
+    canvas.setAttribute("aria-label", "Ballistic. Move with WASD. Click to lock the mouse, then click to fire. Escape releases the mouse.");
     addKey(camera.keysUp, 87);    // W
     addKey(camera.keysDown, 83);  // S
     addKey(camera.keysLeft, 65);  // A
